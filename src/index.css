@@ -1,0 +1,111 @@
+/* Imported stylish font */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&family=Poppins:wght@400;700&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f0c29;
+  background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+  color: #ffffff;
+  margin: 0;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  font-weight: 900;
+  margin: 0 0 30px 0;
+  background: linear-gradient(45deg, #ff00cc, #3333ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* STYLISH ITALICS WORKS */
+h1 i,
+.highlight-italic {
+  font-style: italic;
+  font-family: "Playfair Display", serif;
+  background: linear-gradient(45deg, #ff00cc, #3333ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  padding-right: 30px;
+}
+
+a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00d4ff;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: inline-block;
+}
+
+a:hover {
+  color: #ff00cc;
+  transform: translateY(-5px) scale(1.1);
+  border-bottom: 3px solid #ff00cc;
+  text-shadow: 0 0 15px rgba(255, 0, 204, 0.5);
+}
+
+/* ANIMATION FOR THE COLORS */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.container {
+  max-width: 900px;
+  text-align: center;
+}
+
+/* Blog Post Detail Styling */
+
+.post-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.post-category {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.post-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 22px;
+}
+
+.post-content {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #374151;
+  white-space: pre-line;
+}
